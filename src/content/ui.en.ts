@@ -1,0 +1,25 @@
+export const uiEn = {
+  appEyebrow: 'Western Astrology',
+  brandName: 'Astral Daily',
+  disclaimerShort:
+    'For entertainment and general inspiration only. Horoscope guidance is not professional advice.',
+  homeTitle: 'Welcome to your daily sky guide',
+  homeIntro:
+    'Start with a route preview for daily readings, sign overviews, and compatibility insights.',
+  homeDailyCta: 'Open Daily Preview',
+  homeSignCta: 'Open Sign Overview Preview',
+  homeCompatibilityCta: 'Open Compatibility Preview',
+  continueAsPrefix: 'Continue as',
+  signPickerTitle: 'Choose your zodiac sign',
+  signPickerSubtitle: 'Select one sign to personalize your next screens.',
+  dailyTitle: 'Daily Horoscope (Scaffold)',
+  dailyDateLabel: 'Vietnam date (UTC+7):',
+  dailyInvalidSign: 'This sign is not recognized. Please select a valid zodiac sign.',
+  dailyDisclaimerHeading: 'Friendly reminder',
+  dailyPlaceholderPrefix: 'Route is wired for sign:',
+  signTitle: 'Sign personality overview',
+  signInvalid: 'This sign is not recognized. Please choose a valid zodiac sign.',
+  compatibilityTitle: 'Compatibility summary',
+  compatibilityInvalid: 'One or both signs are invalid. Please use a valid sign pair.',
+  compatibilityPairLabel: 'Current pair:',
+} as const;

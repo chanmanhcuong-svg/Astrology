@@ -1,0 +1,25 @@
+export const uiVi = {
+  appEyebrow: 'Chiêm tinh phương Tây',
+  brandName: 'Astral Daily',
+  disclaimerShort:
+    'Nội dung chỉ mang tính giải trí và truyền cảm hứng chung. Đây không phải lời khuyên chuyên môn.',
+  homeTitle: 'Chào mừng bạn đến với bản đồ sao mỗi ngày',
+  homeIntro:
+    'Bắt đầu với bản xem trước cho luận giải hằng ngày, tổng quan cung hoàng đạo và độ hợp cạ.',
+  homeDailyCta: 'Mở bản xem trước hằng ngày',
+  homeSignCta: 'Mở bản xem trước tổng quan cung',
+  homeCompatibilityCta: 'Mở bản xem trước độ hợp cạ',
+  continueAsPrefix: 'Tiếp tục với',
+  signPickerTitle: 'Chọn cung hoàng đạo của bạn',
+  signPickerSubtitle: 'Chọn một cung để cá nhân hóa các màn hình tiếp theo.',
+  dailyTitle: 'Tử vi hằng ngày (Khung mẫu)',
+  dailyDateLabel: 'Ngày Việt Nam (UTC+7):',
+  dailyInvalidSign: 'Không nhận diện được cung này. Vui lòng chọn cung hợp lệ.',
+  dailyDisclaimerHeading: 'Lưu ý thân thiện',
+  dailyPlaceholderPrefix: 'Tuyến đường đã nối cho cung:',
+  signTitle: 'Tổng quan tính cách cung',
+  signInvalid: 'Không nhận diện được cung này. Vui lòng chọn cung hợp lệ.',
+  compatibilityTitle: 'Tóm tắt độ hợp cạ',
+  compatibilityInvalid: 'Một hoặc cả hai cung không hợp lệ. Vui lòng dùng cặp cung hợp lệ.',
+  compatibilityPairLabel: 'Cặp hiện tại:',
+} as const;
